@@ -1,0 +1,27 @@
+{
+  "name": "fable-search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Search 313 of Aesop’s fables by word, question or exact phrase.",
+  "homepage": "https://mohamedelagamawy.github.io/demos/search/",
+  "scripts": {
+    "dev": "vite",
+    "test": "node test.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
